@@ -1,5 +1,4 @@
 <!doctype html>
-<!-- STATIC DRAFT — NOT DEPLOYED. Repo pending creation by Ethan; set menu button and play address only after GitHub Pages deployment. Bot not created yet; no Bot links on this page. -->
 <html lang="en">
 <head>
 <meta charset="utf-8" />
@@ -193,22 +192,6 @@
   }
   .toast.show{transform:translate(-50%,0);opacity:1}
 
-    /* --- New-user journey (static view; live progress lives in the bot) --- */
-    .journey{margin-top:18px;background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
-    .journey h2{margin:0 0 4px;font-size:19px}
-    .journey .j-sub{color:var(--hint);font-size:13px;line-height:1.5;margin:0 0 12px}
-    .journey h3{margin:16px 0 6px;font-size:16px}
-    .journey ul{margin:6px 0;padding:0;list-style:none}
-    .journey li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.5}
-    .journey li:last-child{border-bottom:0}
-    .journey .pts{font-weight:800;color:var(--accent);white-space:nowrap}
-    .journey .j-note{font-size:12px;color:var(--hint);line-height:1.55;margin:10px 0 0}
-    .journey .j-foot{font-size:12px;color:var(--hint);line-height:1.55;margin:14px 0 0;padding-top:10px;border-top:1px solid var(--line)}
-    .journey .j-cta{margin:12px 0 4px}
-    .journey a{color:var(--accent)}
-    .game-try{margin-top:12px}
-    .game-try .btn{padding:11px 14px;font-size:14px}
-
 </style>
 </head>
 <body>
@@ -218,25 +201,25 @@
   <header class="hero">
     <div class="hero-top">
       <span class="flag" style="background:#198a00">🇿🇲 ZAMBIA</span>
-      <span class="hero-live"><span class="dot"></span> Official MiniApp (draft — not deployed) · Bot [待建]</span>
+      <span class="hero-live"><span class="dot"></span> Official MiniApp &middot; @Bee77777ZambiaBot</span>
     </div>
     <h1>Bee77777 <span>Zambia</span></h1>
     <p class="lead" id="greeting">Follow the Bot to receive the daily activities and enter the game in one tap.</p>
     <div class="hero-meta">
       <span class="chip">⚡ Games of less than 1 minute</span>
-      <span class="chip">🕗 Daily activities · 20:00 (Lusaka, proposed)</span>
+      <span class="chip">🕘 Daily activities · 19:30 (Lusaka)</span>
       <span class="chip">💱 Currency: ZMW</span>
     </div>
-    <div class="hero-note">Static draft — not deployed. Values <b>proposed, pending confirmation</b>: the Bot <b>@Bee77777ZambiaBot</b> is not created yet, the attribution code <b>zambia_ads</b> is [拟定，待核实], and the daily send at <b>20:00 (Lusaka)</b> is proposed. The Zambia channel is live: https://t.me/Bee77777Zambia. No games, amounts, jackpot pools, codes, wagering multipliers or deposit tiers are stated anywhere on this page — all <b>[待确认]</b>.</div>
+    <div class="hero-note">The Bot <b>@Bee77777ZambiaBot</b> and the official channel <b>@Bee77777Zambia</b> are live. Daily activities are sent at <b>19:30 (Lusaka time)</b>.</div>
   </header>
 
   <!-- ATTRIBUTION -->
   <div class="attr" id="attrPanel">
     <div class="attr-head">
-      <h2>Your source · Attribution</h2>
-      <span class="attr-status none" id="attrStatus">Checking…</span>
+      <h2>Your source &middot; Attribution</h2>
+      <span class="attr-status none" id="attrStatus">Checking&hellip;</span>
     </div>
-    <div class="code-big" id="sourceCode">—</div>
+    <div class="code-big" id="sourceCode">&mdash;</div>
     <div class="attr-grid">
       <div class="attr-item">
         <label>Visitor</label>
@@ -244,7 +227,7 @@
       </div>
       <div class="attr-item">
         <label>First visit</label>
-        <strong class="mono" id="visitTime">—</strong>
+        <strong class="mono" id="visitTime">&mdash;</strong>
       </div>
     </div>
     <p class="attr-note">This code came with your link (<b>startapp</b>) and is the one that should accompany your registration and your first deposit. If you came without a campaign link, it shows as <b>no code</b>. Follow the Bot with the same code so your registration stays linked to this campaign.</p>
@@ -252,59 +235,105 @@
 
   <!-- CTAs -->
   <div class="cta-stack">
-    <button class="btn btn-primary" id="playBtn" type="button">🎮 Play now</button>
+    <button class="btn btn-primary" id="playBtn" type="button">&#127918; Play now</button>
     <div class="btn-row">
-      <button class="btn btn-secondary" id="followBotBtn" type="button">📢 Follow the Bot</button>
-      <button class="btn btn-ghost" id="channelBtn" type="button">📣 Join the channel</button>
+      <button class="btn btn-secondary" id="followBotBtn" type="button">&#128227; Follow the Bot</button>
+      <button class="btn btn-ghost" id="channelBtn" type="button">&#128226; Join the channel</button>
     </div>
-    <p class="cta-hint">The Play button opens bee77777.com directly — <b>[归因未接，裸站链]</b>. The Bot is not created yet, so “Follow the Bot” only shows a notice for now [待确认]. Join the channel to get the day’s activities.</p>
+    <p class="cta-hint">Following the Bot puts you on its list: that is how you receive each day's activities at 19:30 (Lusaka time), even if you don't play today. The official channel @Bee77777Zambia publishes the day's activities too.</p>
   </div>
+
+  <!-- WELCOME & POINTS -->
+  <section aria-labelledby="welcomeTitle">
+    <div class="sec-head">
+      <h2 id="welcomeTitle">Welcome bonus &amp; points</h2>
+      <span>New here? Start here.</span>
+    </div>
+    <div class="panel">
+      <h3>Welcome bonus &mdash; 20 ZMW</h3>
+      <p>Claim it via Bot DM — tap “Follow the Bot”, press Start, and the Bot will send your welcome code by private message. The code itself is never printed here.</p>
+    </div>
+    <div class="panel">
+      <h3>Points</h3>
+      <p><b>+20 points</b> per friend you invite — credited after your friend stays in the channel for 24 hours.</p>
+      <p>Redeem your points for a bonus:</p>
+      <table>
+        <tr><th>Points</th><th>Bonus</th></tr>
+        <tr><td>100</td><td><b>6 ZMW</b></td></tr>
+        <tr><td>200</td><td><b>12 ZMW</b></td></tr>
+        <tr><td>300</td><td><b>18 ZMW</b></td></tr>
+      </table>
+      <p>Minimum redemption is <b>100 points</b>. Redeemed bonus carries a <b>20x turnover</b> requirement. You can also boost your balance with Earn Cash tasks in the site.</p>
+    </div>
+  </section>
+
+  <!-- FIRST DEPOSIT -->
+  <section aria-labelledby="depositTitle">
+    <div class="sec-head">
+      <h2 id="depositTitle">First deposit</h2>
+      <span>8 tiers · 3x turnover</span>
+    </div>
+    <div class="panel">
+      <table>
+        <tr><th>Deposit</th><th>Bonus</th></tr>
+        <tr><td>ZK 20</td><td><b>+0</b></td></tr>
+        <tr><td>ZK 40</td><td><b>+10</b></td></tr>
+        <tr><td>ZK 60</td><td><b>+15</b></td></tr>
+        <tr><td>ZK 100</td><td><b>+20</b></td></tr>
+        <tr><td>ZK 200</td><td><b>+35</b></td></tr>
+        <tr><td>ZK 600</td><td><b>+95</b></td></tr>
+        <tr><td>ZK 1,000</td><td><b>+155</b></td></tr>
+        <tr><td>ZK 2,000</td><td><b>+195</b></td></tr>
+      </table>
+      <p>Payments: Airtel, MTN MoMo, Zamtel. Choose your payment method, enter your phone number, select your amount, and tap Deposit.</p>
+    </div>
+  </section>
 
   <!-- GAMES -->
   <section aria-labelledby="gamesTitle">
     <div class="sec-head">
       <h2 id="gamesTitle">Top games in Zambia</h2>
-      <span>To be confirmed</span>
+      <span>Confirmed by KOKO</span>
     </div>
-
     <article class="game">
       <div class="game-placeholder">
         <div class="big">🎰</div>
-        <strong>Top game 1 — [待确认]</strong>
-        <small>To be confirmed — KOKO will confirm Zambia’s top 3 games by betting heat.</small>
+        <strong>Fortune Garuda 1000</strong>
+        <small>Confirmed top game in Zambia &mdash; in-game screenshot pending.</small>
       </div>
       <div class="game-body">
-        <h3>Top game 1</h3>
-        <p>No game name, provider or details yet — nothing here is invented.</p>
-        <div class="pending-note">ℹ️ Zambia’s top games are still <b>pending confirmation</b> by the operations lead (KOKO). No game name, provider, paytable or screenshot is published until confirmed and captured inside Bee77777.</div>
+        <h3>Fortune Garuda 1000</h3>
+        <p>One of Zambia's most-played games, confirmed by KOKO. Real in-game screenshot pending capture inside Bee77777.</p>
       </div>
     </article>
+
     <article class="game">
       <div class="game-placeholder">
         <div class="big">🎲</div>
-        <strong>Top game 2 — [待确认]</strong>
-        <small>To be confirmed — KOKO will confirm Zambia’s top 3 games by betting heat.</small>
+        <strong>Lucky Jaguar 500</strong>
+        <small>Confirmed top game in Zambia &mdash; in-game screenshot pending.</small>
       </div>
       <div class="game-body">
-        <h3>Top game 2</h3>
-        <p>No game name, provider or details yet — nothing here is invented.</p>
-        <div class="pending-note">ℹ️ Zambia’s top games are still <b>pending confirmation</b> by the operations lead (KOKO). No game name, provider, paytable or screenshot is published until confirmed and captured inside Bee77777.</div>
+        <h3>Lucky Jaguar 500</h3>
+        <p>One of Zambia's most-played games, confirmed by KOKO. Real in-game screenshot pending capture inside Bee77777.</p>
       </div>
     </article>
+
     <article class="game">
       <div class="game-placeholder">
         <div class="big">🃏</div>
-        <strong>Top game 3 — [待确认]</strong>
-        <small>To be confirmed — KOKO will confirm Zambia’s top 3 games by betting heat.</small>
+        <strong>Fortune Coins 2</strong>
+        <small>Confirmed top game in Zambia &mdash; in-game screenshot pending.</small>
       </div>
       <div class="game-body">
-        <h3>Top game 3</h3>
-        <p>No game name, provider or details yet — nothing here is invented.</p>
-        <div class="pending-note">ℹ️ Zambia’s top games are still <b>pending confirmation</b> by the operations lead (KOKO). No game name, provider, paytable or screenshot is published until confirmed and captured inside Bee77777.</div>
+        <h3>Fortune Coins 2</h3>
+        <p>One of Zambia's most-played games, confirmed by KOKO. Real in-game screenshot pending capture inside Bee77777.</p>
       </div>
     </article>
-    <p style="font-size:12px;color:var(--hint);margin:2px 2px 0;line-height:1.5">No game images on this page: Zambia has no verified in-game screenshots yet, and no AI image is used to stand in for a real screenshot. Real screenshots are added only after the top games are confirmed and captured inside the Bee77777 platform.</p>
+
+    <p style="font-size:12px;color:var(--hint);margin:2px 2px 0;line-height:1.5">Real in-game screenshots will be added once captured inside the Bee77777 platform, cropped to hide balances and usernames.</p>
   </section>
+
   <!-- HOW IT WORKS -->
   <section aria-labelledby="stepsTitle">
     <div class="sec-head">
@@ -316,29 +345,30 @@
         <div class="step-num">1</div>
         <div>
           <h3>Follow the Bot with your code</h3>
-          <p>Tap “Follow the Bot” — the Zambia Bot is not created yet [待确认], so the button only shows a notice for now. Once the Bot is live, it will open with your same source code (<span class="mono-inline" id="stepCode">zambia_ads</span> [拟定，待核实]). Press Start and complete registration in 3 steps: <b>Zambia</b> (fixed country) → your <b>game ID</b> (you can skip it) → <b>age confirmation</b>.</p>
+          <p>Tap “Follow the Bot”: @Bee77777ZambiaBot opens with your same source code (<span class="mono-inline" id="stepCode">—</span>). Press Start and complete registration in 3 steps: <b>Zambia</b> (fixed country) → your <b>game ID</b> (you can skip it) → <b>age confirmation</b>.</p>
         </div>
       </div>
       <div class="step">
         <div class="step-num">2</div>
         <div>
           <h3>Join the official channel</h3>
-          <p>The Zambia channel is live: <a href="https://t.me/Bee77777Zambia">https://t.me/Bee77777Zambia</a>. Official news and activities will be published there, and the Bot will verify your channel membership during registration once it is created and made a channel admin.</p>
+          <p>Official news and Zambia activities are published in @Bee77777Zambia, and the Bot verifies your channel membership during registration.</p>
         </div>
       </div>
       <div class="step">
         <div class="step-num">3</div>
         <div>
           <h3>Play and come back whenever you like</h3>
-          <p>Enter the game from here or from the Bot: it stays in your Telegram chat list as a permanent second access. Every day at 20:00 (Lusaka, proposed) the Bot sends the activity of the day. The Play button opens bee77777.com directly — <b>[归因未接，裸站链]</b>.</p>
+          <p>Enter the game from here or from the Bot: it stays in your Telegram chat list as a permanent second access. Every day at 19:30 (Lusaka) the Bot sends the activity of the day.</p>
         </div>
       </div>
     </div>
   </section>
+
   <footer>
     <div class="age">18+</div>
     <p><strong>For adults 18+ only.</strong></p>
-    <p>Play responsibly. Bee77777 Zambia · Static draft — not deployed · Repository pending creation by Ethan · Bot @Bee77777ZambiaBot (proposed — not created yet) · Channel https://t.me/Bee77777Zambia · Daily activities at 20:00 (Lusaka, proposed).</p>
+    <p>Play responsibly. Bee77777 Zambia · Official bot @Bee77777ZambiaBot · Channel @Bee77777Zambia · Daily activities at 19:30 (Lusaka time).</p>
   </footer>
 </div>
 
@@ -372,7 +402,7 @@
   function sanitize(code){
     if (!code) return null;
     code = String(code).trim();
-    if (!/^[A-Za-z0-9_-]{1,64}$/.test(code)) return null;
+    if (!/^[A-Za-z0-9_-]{1,512}$/.test(code)) return null;
     return code;
   }
   function fromParams(params){
@@ -415,7 +445,7 @@
 
   var code = readStartParam();
   var codeLabel = code ? code : 'no code';
-  var botCode = code ? code : 'bot';
+  var botCode = (code && code.length <= 64) ? code : 'bot';
 
   /* ---------- Visitor + timestamp ---------- */
   var visitor = 'Visitor';
@@ -460,28 +490,13 @@
     openExternal('https://bee77777.com');
   });
   document.getElementById('followBotBtn').addEventListener('click', function(){
-    // Bot not created yet: no Bot link on this page (iron rule). Show notice only.
-    showToast('The Zambia Bot is not created yet — [待确认]');
+    openTelegram('https://t.me/Bee77777ZambiaBot?start=' + encodeURIComponent(botCode));
   });
   document.getElementById('channelBtn').addEventListener('click', function(){
     openTelegram('https://t.me/Bee77777Zambia');
   });
 
   /* ---------- Copy buttons ---------- */
-
-  /* ---------- New-user journey links (static page: taps go to the bot) ---------- */
-  var _tgLinks = document.querySelectorAll('[data-tg]');
-  for (var _i = 0; _i < _tgLinks.length; _i++) {
-    (function(el){
-      el.addEventListener('click', function(ev){ ev.preventDefault(); openTelegram(el.getAttribute('href')); });
-    })(_tgLinks[_i]);
-  }
-  var _extLinks = document.querySelectorAll('[data-ext]');
-  for (var _j = 0; _j < _extLinks.length; _j++) {
-    (function(el){
-      el.addEventListener('click', function(ev){ ev.preventDefault(); openExternal(el.getAttribute('href')); });
-    })(_extLinks[_j]);
-  }
 
   var toast = document.getElementById('toast');
   var toastTimer = null;
@@ -523,7 +538,6 @@
     })(copyBtns[i]);
   }
 })();
-
 </script>
 </body>
 </html>
